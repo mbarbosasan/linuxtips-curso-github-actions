@@ -1,0 +1,13 @@
+name: Pipeline de Testes dos Arquivos Terraform
+
+on:
+  workflow_dispatch:
+
+jobs:
+  testa-terraform:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Chama o script
+        run: ./scripts/valida-tf.sh
