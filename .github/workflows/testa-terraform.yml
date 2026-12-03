@@ -10,4 +10,6 @@ jobs:
       - uses: actions/checkout@v4
       
       - name: Chama o script
+        env: 
+          TERRAFORM_VERSION: ${{ vars.TERRAFORM_VERSION}}
         run: ./scripts/valida-tf.sh
