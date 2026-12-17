@@ -8,9 +8,9 @@ jobs:
     steps:
       - name: Testes de cobertura
         id: test-cobertura
-        run: echo "porcentagem=87" >> "$GITHUB_OUTPUT"
+        run: echo "resultado=87" >> "$GITHUB_OUTPUT"
     outputs:
-      test-cobertura: ${{ steps.test-cobertura.outputs.porcentagem}}
+      test-cobertura: ${{ steps.test-cobertura.outputs.resultado}}
 
   quality-gate:
     runs-on: ubuntu-latest
