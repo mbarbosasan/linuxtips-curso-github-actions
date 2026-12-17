@@ -16,6 +16,11 @@ jobs:
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
+        
+      - name: Install dependencies
+        id: deps
+        working-directory: app
+        run: npm ci
 
       - name: Lint NPM
         id: lint
@@ -29,10 +34,7 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Install dependencies
-        id: deps
-        working-directory: app
-        run: npm ci
+
 
       - name: Run unit tests
         id: test
