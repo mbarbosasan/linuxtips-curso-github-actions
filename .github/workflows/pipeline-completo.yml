@@ -45,6 +45,10 @@ jobs:
           cache: 'npm'
           cache-dependency-path: app/package-lock.json
 
+      - name: Install deps
+        working-directory: app
+        run: npm ci
+
       - name: Run unit tests
         id: test
         working-directory: app
