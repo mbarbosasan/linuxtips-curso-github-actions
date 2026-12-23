@@ -1,4 +1,4 @@
-const { defineConfig } = require("jest");
+const { defineConfig } = require('jest');
 
 module.exports = defineConfig({
   coverageThreshold: {
